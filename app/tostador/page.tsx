@@ -51,6 +51,7 @@ const TostadorPage = () => {
         main
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_wy52y/'}
+        needsCaptcha={true}
         />
       <Banner
         title="Tostadoras Diseñadas para su Éxito"
@@ -147,6 +148,7 @@ const TostadorPage = () => {
         Consulta por nuestras Selladoras Manual y de Pedal, Zarandas Muestreras y Clasificadora para complementar  tu equipo de tostaduría"
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_wy52y/'}
+        needsCaptcha={true}
       />
       <Footer />
     </div>

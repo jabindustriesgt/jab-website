@@ -50,6 +50,7 @@ const SecoPage = () => {
         main
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_dp8h3/'}
+        needsCaptcha={true}
         />
       <Banner
         title="Soluciones para Beneficio Seco de Alta Calidad"
@@ -126,6 +127,7 @@ const SecoPage = () => {
           subtitle="Únase a las principales tostadurías que ya han elegido JAB y lleve su negocio al siguiente nivel. ¡Transforme su proceso hoy!"
           textButton="Cotizar"
           link={'https://b24-f1mrz5.bitrix24.site/crm_form_dp8h3/'}
+          needsCaptcha={true}
         />
       <Footer />
     </div>

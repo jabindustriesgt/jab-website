@@ -44,6 +44,7 @@ const TrillaPage = () => {
         main
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_ubbc1/'}
+        needsCaptcha={true}
         />
         <Banner
         title="¿Listo para convertir su café en oro? "
@@ -74,6 +75,7 @@ const TrillaPage = () => {
         subtitle="Únase a las principales tostadurías que ya han elegido JAB y lleve su negocio al siguiente nivel. ¡Transforme su proceso hoy!"
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_ubbc1/'}
+        needsCaptcha={true}
       />
       <Footer />
     </div>

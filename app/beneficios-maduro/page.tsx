@@ -48,6 +48,7 @@ const MaduroPage = () => {
         main
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_luiea/'}
+        needsCaptcha={true}
         />
       <Banner
         title="Transforma Tus Granos con los Mejores Equipos"
@@ -145,6 +146,7 @@ const MaduroPage = () => {
           subtitle="Únase a las principales tostadurías que ya han elegido JAB y lleve su negocio al siguiente nivel. ¡Transforme su proceso hoy!"
           textButton="Cotizar"
           link={'https://b24-f1mrz5.bitrix24.site/crm_form_luiea/'}
+          needsCaptcha={true}
         />
       <Footer />
     </div>

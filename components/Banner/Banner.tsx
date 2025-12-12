@@ -3,6 +3,7 @@ import ButtonSecondary from '../ButtonSecondary/ButtonSecondary'
 import Image from 'next/image'
 import TitlePrincipal from '../TitlePrincipal/TitlePrincipal'
 import ImagesSlider from '../ImagesSlider/ImagesSlider'
+import CaptchaButton from '../CaptchaButton/CaptchaButton'
 
 
 interface BannerProps {
@@ -15,9 +16,10 @@ interface BannerProps {
     main?: boolean
     imageList?: string[]
     video?: string
+    needsCaptcha?: boolean
 }
 
-const Banner = ({ image, title, subtitle, textButton, link, color, main, imageList, video }: BannerProps) => {
+const Banner = ({ image, title, subtitle, textButton, link, color, main, imageList, video, needsCaptcha }: BannerProps) => {
   return (
     <div className={`banner_container ${color} ${main ? 'h-[600px]' : 'h-[400px]'}`}>
         {
@@ -29,7 +31,11 @@ const Banner = ({ image, title, subtitle, textButton, link, color, main, imageLi
             <TitlePrincipal title={title} color='text-white' main={main} />
             <p className="banner_subtitle">{subtitle}</p>
             {
-                textButton && link && (
+                textButton && link && needsCaptcha && (
+                    <CaptchaButton link={link} label={textButton} />
+                )
+            }
+            {                textButton && link && !needsCaptcha && (
                     <ButtonSecondary label={textButton} link={link} />
                 )
             }

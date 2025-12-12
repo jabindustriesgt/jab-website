@@ -46,6 +46,7 @@ const MolinoPage = () => {
         main
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_qqbuj/'}
+        needsCaptcha={true}
         />
       <Banner
         title="Transforme su negocio con el Molino de Café JAB"
@@ -75,6 +76,7 @@ const MolinoPage = () => {
         subtitle="Únase a las mejores cafeterías y usuarios de tostaduría que ya confían en JAB para ofrecer una calidad incomparable."
         textButton="Cotizar"
         link={'https://b24-f1mrz5.bitrix24.site/crm_form_qqbuj/'}
+        needsCaptcha={true}
       />
       <Footer />
     </div>
