@@ -20,11 +20,16 @@ const CaptchaButton = ({ link, label = 'Cotizar' }: CotizarConCaptchaProps) => {
   const handleCaptchaChange = (token: string | null) => {
     if (token) {
       setVerified(true)
+      const newWindow = window.open(link, '_blank')
+      
+      if (!newWindow || newWindow.closed || typeof newWindow.closed === 'undefined') {
+        window.location.href = link
+      }
+      
       setTimeout(() => {
-        window.open(link, '_blank')
         setShowModal(false)
         setVerified(false)
-      }, 500)
+      }, 300)
     }
   }
 
