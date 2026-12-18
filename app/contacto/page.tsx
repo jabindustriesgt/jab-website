@@ -39,7 +39,7 @@ const ContactoPage = () => {
             <h1 className="lg:text-4xl text-3xl font-medium text-start font-montserrat text-primary">
             Siempre es un gusto poder ayudarte.
             </h1>
-            <Link href='https://b24-f1mrz5.bitrix24.site/crm_form_ahckh/' className='bg-primary btn font-montserrat text-white hover:bg-primary/80 outline-none'>
+            <Link href='https://jab-crm-production-5502.up.railway.app/formularios/contacto' className='bg-primary btn font-montserrat text-white hover:bg-primary/80 outline-none'>
               Contacto general
             </Link>
           </div>

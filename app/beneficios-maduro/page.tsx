@@ -47,7 +47,7 @@ const MaduroPage = () => {
         imageList={images2}
         main
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_luiea/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/beneficio-maduro'}
         needsCaptcha={true}
         />
       <Banner
@@ -145,7 +145,7 @@ const MaduroPage = () => {
           title="No se quede atrás"
           subtitle="Únase a las principales tostadurías que ya han elegido JAB y lleve su negocio al siguiente nivel. ¡Transforme su proceso hoy!"
           textButton="Cotizar"
-          link={'https://b24-f1mrz5.bitrix24.site/crm_form_luiea/'}
+          link={'https://jab-crm-production-5502.up.railway.app/formularios/beneficio-maduro'}
           needsCaptcha={true}
         />
       <Footer />

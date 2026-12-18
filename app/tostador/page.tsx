@@ -50,7 +50,7 @@ const TostadorPage = () => {
         video='/assets/videos/inicio2.mp4'
         main
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_wy52y/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/tostadores'}
         needsCaptcha={true}
         />
       <Banner
@@ -147,7 +147,7 @@ const TostadorPage = () => {
         subtitle="Optimiza tu negocio con nuestra maquinaria diseñada para preservar la calidad, eficiencia y seguridad.
         Consulta por nuestras Selladoras Manual y de Pedal, Zarandas Muestreras y Clasificadora para complementar  tu equipo de tostaduría"
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_wy52y/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/tostadores'}
         needsCaptcha={true}
       />
       <Footer />

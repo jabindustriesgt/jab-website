@@ -41,7 +41,7 @@ const Footer = () => {
                 </div>
             </nav>
             <nav className='md:flex-col flex-col-reverse flex gap-4 justify-start items-start '>
-                <Link href='https://b24-f1mrz5.bitrix24.site/crm_form_ahckh/' className='border-2 border-primary bg-white btn font-montserrat text-primary hover:bg-primary/80 hover:text-white outline-none'>
+                <Link href='https://jab-crm-production-5502.up.railway.app/formularios/contacto' className='border-2 border-primary bg-white btn font-montserrat text-primary hover:bg-primary/80 hover:text-white outline-none'>
                 Contactános
                 </Link>
                 <div className='flex flex-col gap-4'>

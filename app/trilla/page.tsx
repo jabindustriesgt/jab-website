@@ -43,7 +43,7 @@ const TrillaPage = () => {
         imageList={images}
         main
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_ubbc1/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/trillas'}
         needsCaptcha={true}
         />
         <Banner
@@ -74,7 +74,7 @@ const TrillaPage = () => {
         title="No se quede atrás"
         subtitle="Únase a las principales tostadurías que ya han elegido JAB y lleve su negocio al siguiente nivel. ¡Transforme su proceso hoy!"
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_ubbc1/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/trillas'}
         needsCaptcha={true}
       />
       <Footer />

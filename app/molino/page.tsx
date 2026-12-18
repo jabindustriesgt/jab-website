@@ -45,7 +45,7 @@ const MolinoPage = () => {
         imageList={images}
         main
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_qqbuj/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/molinos'}
         needsCaptcha={true}
         />
       <Banner
@@ -75,7 +75,7 @@ const MolinoPage = () => {
         title="No se conforme con menos"
         subtitle="Únase a las mejores cafeterías y usuarios de tostaduría que ya confían en JAB para ofrecer una calidad incomparable."
         textButton="Cotizar"
-        link={'https://b24-f1mrz5.bitrix24.site/crm_form_qqbuj/'}
+        link={'https://jab-crm-production-5502.up.railway.app/formularios/molinos'}
         needsCaptcha={true}
       />
       <Footer />
